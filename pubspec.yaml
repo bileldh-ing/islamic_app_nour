@@ -16,7 +16,7 @@ dependencies:
   geolocator: any
   geocoding: any
   flutter_compass: any
-  flutter_map: any
+  flutter_map: 8.4.0
   latlong2: any
   flutter_local_notifications: any
   timezone: any
